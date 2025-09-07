@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1757251909 source:c:\users\dell\desktop\day_two02\challenge4day_two\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
